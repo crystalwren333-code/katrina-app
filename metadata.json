@@ -1,0 +1,7 @@
+{
+  "name": "Katrina",
+  "description": "A real-time, high-speed Chinese-English translation tool powered by Google Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
